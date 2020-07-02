@@ -1,0 +1,3 @@
+Welcome to the angry-monsters.github.io wiki!
+
+To use: all data is stored locally in your browser; the clear data button wipes the local storage and refreshes the page (helpful if it's buggy). Save/download all files at the end of your session. Monsters can be directly added to an encounter, but it is a better workflow to add monsters to the bestiary and then build encounters using the dropdown list (which pulls from the bestiary). 
